@@ -1,0 +1,7 @@
+# configuração de exemplo da conexão com o banco
+# copie este arquivo com o nome db.properties e coloque o seu usuário e senha
+
+driver=com.mysql.cj.jdbc.Driver
+url=jdbc:mysql://localhost:3306/campeonato
+usuario=root
+senha=SUA_SENHA_AQUI
